@@ -87,7 +87,11 @@ export default function StoryPage() {
             <div className="space-y-5">
               {section.paragraphs.map((para, pi) => (
                 <p key={pi} className="text-base leading-relaxed text-brand-gray">
-                  {para}
+                  {para.split(/(\*\*[^*]+\*\*)/g).map((part, i) =>
+                    part.startsWith('**') && part.endsWith('**')
+                      ? <strong key={i}>{part.slice(2, -2)}</strong>
+                      : part,
+                  )}
                 </p>
               ))}
             </div>

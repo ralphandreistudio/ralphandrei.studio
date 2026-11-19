@@ -18,6 +18,63 @@ export interface Story {
 
 export const stories: Story[] = [
   {
+    slug: 'cs-expo-2026-devday',
+    title: 'CS Expo 2026 DevDay Brings Industry Voices and Thesis Awards to FEU Tech',
+    date: 'November 12, 2026',
+    dateIso: '2026-11-12',
+    excerpt:
+      'FEU Tech closed CS Expo 2026: NEOSTALGIA with a keynote on careers in AI, a panel on Philippine tech, three lightning talks, and awards for the batch’s best research.',
+    cover: '/stories/cs-expo-2026-devday/poster.jpg',
+    coverAlt: 'CS Expo 2026: NEOSTALGIA poster with a rocket above a futuristic city, announcing Dev Day on November 12 at FEU Tech.',
+    photos: [
+      { src: '/stories/cs-expo-2026-devday/1.jpg', alt: 'Medal-wearing award recipients hold up their certificates at FEU Tech.' },
+      { src: '/stories/cs-expo-2026-devday/2.jpg', alt: 'A speaker addresses the audience from a lectern beside a projected slide.' },
+      { src: '/stories/cs-expo-2026-devday/3.jpg', alt: 'Six people pose on the DevDay stage with a certificate at the center of the group.' },
+      { src: '/stories/cs-expo-2026-devday/4.jpg', alt: 'A presenter gestures toward the lectern during an onstage discussion.' },
+      { src: '/stories/cs-expo-2026-devday/5.jpg', alt: 'Attendees chat beside an “Information reimagined” display.' },
+      { src: '/stories/cs-expo-2026-devday/6.jpg', alt: 'The stage screen welcomes attendees back for day four of CS Expo 2026: NEOSTALGIA.' },
+    ],
+    sections: [
+      {
+        paragraphs: [
+          'On November 12, 2026, the FEU Institute of Technology closed out CS Expo 2026: NEOSTALGIA with DevDay & Awarding Ceremony. After days of thesis presentations, the final day turned to the industry side of computing: a keynote, a panel, three lightning talks, and the awards for the batch’s best research.',
+        ],
+      },
+      {
+        heading: 'The Program',
+        paragraphs: [
+          'The day started at 9:00 AM with the invocation and national anthem, followed by opening remarks. The keynote and panel filled the morning. After lunch came three lightning talks, then the awarding ceremony, which ran until closing remarks at 4:55 PM.',
+        ],
+      },
+      {
+        heading: 'The Talks',
+        paragraphs: [
+          'The theme across the day was careers: how to build one, how to start one, and what it looks like from the inside.',
+          '**Paul Soliman** of BYC Ventures delivered the keynote, Building a Meaningful Tech Career in the Age of AI.',
+          'The panel, **The Next Wave of Philippine Tech**, brought together Paul Soliman, **Angel Reyes** from DICT, **Kyle Reyes**, and **Hans Joachim Roth Montenegro**, Chief HR Officer. They talked about where the local tech scene is heading and what graduating students should be ready for.',
+          'The afternoon belonged to three lightning talks:',
+          '**Patrick Agbayani** on When There’s No Rubric: Finding Your Footing in Your First Tech Role.',
+          '**Ma. Tricia Gapas**, an FEU Tech alumna, on Careers in the Evolving Tech Landscape.',
+          '**Renato “Thirdy” Tan III** on A Day in the Life of a Filipino Engineer in a Global AI Venture.',
+        ],
+      },
+      {
+        heading: 'The Awards',
+        paragraphs: [
+          'The awarding ceremony began at 2:35 PM with Best Poster and Best AVP, followed by Best Thesis per Category. The final stretch recognized Most Innovative Thesis, Best Presenter Overall, Outstanding Mentor, and Best Thesis Overall.',
+        ],
+      },
+      {
+        heading: 'Behind DevDay',
+        paragraphs: [
+          'DevDay is the closing day of CS Expo, the annual culminating activity where FEU Tech’s fourth-year CS students present their theses. This year’s edition was supported by sponsors including OpenText, Internly, and RELX. For students about to start their internships, it was a chance to hear from people a few steps ahead of them, and to see their batch’s work recognized in the same room.',
+        ],
+      },
+    ],
+    credit:
+      'Studio Ralph Andrei served as media partner for CS Expo 2026: DevDay & Awarding Ceremony at the FEU Institute of Technology, Manila.',
+  },
+  {
     slug: 'devday-exchange-manila-2026',
     title: 'OpenAI DevDay Exchange Manila Gathers Local Builders at AWS BGC',
     date: 'November 6, 2026',
