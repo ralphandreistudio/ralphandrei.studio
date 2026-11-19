@@ -61,7 +61,8 @@ export const stories: Story[] = [
       {
         heading: 'The Awards',
         paragraphs: [
-          'The awarding ceremony began at 2:35 PM with Best Poster and Best AVP, followed by Best Thesis per Category. The final stretch recognized Most Innovative Thesis, Best Presenter Overall, Outstanding Mentor, and Best Thesis Overall.',
+          'The awarding ceremony began at 2:35 PM with Best Poster and Best AVP, followed by Best Thesis per Category. The final awards included Most Innovative Thesis, Best Presenter Overall, Outstanding Mentor, and Overall Best Thesis.',
+          'NERDS 2.0 won Overall Best Thesis with a score of 99.50. VerTechs placed second with 97.00, and Stochastic4 took third with 96.67.',
         ],
       },
       {
