@@ -12,5 +12,5 @@ export const DEFAULT_PAGE_META = {
   description:
     'Freelance photographer in Metro Manila — events, portraits, celebrations, sports, dance, real estate, and more.',
   path: '/',
-  image: '/og-image.png',
+  image: '/og-image-2026-12-15.png',
 } as const

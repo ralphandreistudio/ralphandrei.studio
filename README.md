@@ -2,16 +2,16 @@
 
 ## Open Graph / Facebook link preview image
 
-The home page is captured as `public/og-image.png` (1200×630) for social previews.
+The home page is captured as `public/og-image-2026-12-15.png` (1200×630) for social previews.
 
 ```bash
 npx playwright install chromium   # once per machine
-npm run capture-og                # screenshots live site → public/og-image.png (see script for OG_CAPTURE_URL)
+npm run capture-og                # screenshots live site → the current versioned OG image (see script for OG_CAPTURE_URL)
 ```
 
 **Vercel:** set `VITE_SITE_URL` to your public URL in Production (e.g. `https://ralphandrei-studio.vercel.app`). The build must not use the per-deployment `VERCEL_URL` in `og:image` — those URLs can return **401** to Facebook’s crawler, so the preview has no image.
 
-After changing the landing page design, run `capture-og` again and commit the updated PNG. Facebook may cache the old image — use the [Sharing Debugger](https://developers.facebook.com/tools/debug/) and **Scrape Again**.
+After changing the landing page design, add a newly named OG image in `scripts/capture-og-image.mjs`, update the image URL in `index.html` and `src/config/site.ts`, then run `capture-og` and commit the PNG. Facebook caches images by URL, so use the [Sharing Debugger](https://developers.facebook.com/tools/debug/) and **Scrape Again** after deployment.
 
 ---
 
